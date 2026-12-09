@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sentence Clinic - Klinik Dokter Kalimat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand">
+      <div class="imgbox plain" style="width:56px;height:56px;aspect-ratio:1/1" data-label="Logo">
+        <img src="assets/images/logo-klinik.png" alt="Logo Sentence Clinic, klinik dokter kalimat">
+      </div>
+      <div>
+        <h1>Sentence Clinic</h1>
+        <small>Klinik Dokter Kalimat untuk Siswa SD</small>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Pilih tampilan">
+      <button class="tab" role="tab" id="tab-clinic" data-act="tab" data-v="clinic" aria-selected="true"><span class="cross"></span>Ruang Klinik Interaktif</button>
+      <button class="tab" role="tab" id="tab-ebook" data-act="tab" data-v="ebook" aria-selected="false"><span class="cross"></span>Buku Panduan Rekam Medis</button>
+    </nav>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

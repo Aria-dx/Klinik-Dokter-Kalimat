@@ -1,0 +1,128 @@
+/* ============================================================
+   style.css - Sentence Clinic (Klinik Dokter Kalimat untuk Siswa SD)
+   Palet pastel klinik, font minimal 18px, tombol min-height 48px
+   ============================================================ */
+:root{
+  --sky:#EBF5FB; --blue:#2980B9; --blue-dark:#1F618D; --green:#27AE60; --green-bg:#EAFAF1;
+  --red:#C0392B; --red-bg:#FDEDEC; --yellow:#F39C12; --white:#FFFFFF; --ink:#1B2631; --muted:#566573; --line:#D6EAF8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Nunito","Quicksand","Trebuchet MS",Arial,sans-serif;font-size:18px;line-height:1.6;color:var(--ink);background:var(--sky)}
+h1,h2,h3,h4{line-height:1.25;margin:0 0 .5em}
+h1{font-size:1.6rem} h2{font-size:1.45rem} h3{font-size:1.2rem} h4{font-size:1.05rem}
+p{margin:0 0 .8em}
+
+/* tombol */
+button{font-family:inherit;font-size:1rem;font-weight:700;cursor:pointer;min-height:48px;border-radius:12px;border:2px solid var(--blue);background:var(--white);color:var(--blue-dark);padding:10px 18px}
+button:hover{background:var(--sky)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+button.primary{background:var(--blue);color:#fff}
+button.primary:hover{background:var(--blue-dark)}
+button.good{background:var(--green);border-color:var(--green);color:#fff}
+button.warn{background:var(--yellow);border-color:var(--yellow);color:#fff}
+button:disabled{opacity:.5;cursor:not-allowed}
+
+/* header */
+.topbar{background:var(--white);border-bottom:4px solid var(--blue);position:sticky;top:0;z-index:20}
+.topbar-in{max-width:1040px;margin:0 auto;padding:10px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;flex:1 1 280px}
+.brand h1{margin:0;font-size:1.35rem;color:var(--blue-dark)}
+.brand small{display:block;color:var(--muted);font-size:.8rem;font-weight:600}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{border-radius:12px;border:2px solid var(--blue);background:var(--white);color:var(--blue-dark);padding:8px 16px;display:flex;align-items:center;gap:8px}
+.tab[aria-selected="true"]{background:var(--blue);color:#fff}
+.cross{display:inline-block;width:16px;height:16px;position:relative;flex:none}
+.cross::before,.cross::after{content:"";position:absolute;background:currentColor;border-radius:2px}
+.cross::before{left:6px;top:0;width:4px;height:16px}
+.cross::after{left:0;top:6px;width:16px;height:4px}
+
+main{max-width:1040px;margin:0 auto;padding:20px 16px 60px}
+.card{background:var(--white);border:2px solid var(--line);border-radius:18px;padding:18px;margin-bottom:18px}
+.row{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.grow{flex:1 1 260px}
+.muted{color:var(--muted)}
+.small{font-size:.9rem}
+
+/* gambar dengan kotak berukuran tetap */
+.imgbox{background:var(--sky);border:2px dashed var(--line);border-radius:14px;overflow:hidden;position:relative;max-width:100%;flex:none;display:flex;align-items:center;justify-content:center}
+.imgbox img{width:100%;height:100%;object-fit:contain;display:block}
+.imgbox.noimg::after{content:attr(data-label);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;font-size:.8rem;font-weight:700;color:var(--blue)}
+.imgbox.plain{border:none;background:transparent}
+
+/* lencana status */
+.badge{display:inline-block;padding:2px 12px;border-radius:999px;font-size:.85rem;font-weight:800;border:2px solid transparent}
+.badge.warn{background:#FEF5E7;color:#9C640C;border-color:var(--yellow)}
+.badge.info{background:var(--sky);color:var(--blue-dark);border-color:var(--blue)}
+.badge.ok{background:var(--green-bg);color:#1E8449;border-color:var(--green)}
+.badge.bad{background:var(--red-bg);color:var(--red);border-color:var(--red)}
+
+/* balok unsur sintaksis S-P-O-Pel-Ket */
+.blocks{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.blk{display:inline-flex;flex-direction:column;border-radius:12px;padding:6px 12px;border:2px solid rgba(0,0,0,.08)}
+.blk .bdg{font-size:.72rem;letter-spacing:.02em;margin-bottom:2px;opacity:.95}
+.blk span{font-weight:700}
+.f-S{background:#D6EAF8;color:#1B4F72}
+.f-P{background:#FADBD8;color:#78281F}
+.f-O{background:#D5F5E3;color:#145A32}
+.f-Pel{background:#E8DAEF;color:#4A235A}
+.f-Ket{background:#FCF3CF;color:#7D6608}
+.f-X{background:#EAECEE;color:#2C3E50}
+.f-M{background:#fff;color:var(--red);border:2px dashed var(--red)}
+.reading-label{font-weight:800;color:var(--blue-dark);margin-top:8px}
+
+/* before - after */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:720px){.ba{grid-template-columns:1fr}}
+.ba .side{border-radius:16px;padding:16px;border:3px solid}
+.ba .before{background:var(--red-bg);border-color:var(--red)}
+.ba .after{background:var(--green-bg);border-color:var(--green)}
+.ba .tag{font-weight:800;text-transform:uppercase;font-size:.85rem;letter-spacing:.04em}
+.before .tag{color:var(--red)}
+.after .tag{color:#1E8449}
+.sentence{font-size:1.15rem;font-weight:800;margin:6px 0}
+
+/* daftar pasien */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.patient{display:flex;flex-direction:column;gap:10px;margin:0}
+.patient .num{font-weight:800;color:var(--blue)}
+.patient h3{font-size:1.05rem;margin:0}
+
+/* pilihan jawaban dan umpan balik */
+.opt{display:block;width:100%;text-align:left;margin:8px 0;font-weight:600;border-width:2px}
+.opt.right{background:var(--green-bg);border-color:var(--green);color:#145A32}
+.opt.wrong{background:var(--red-bg);border-color:var(--red);color:#78281F}
+.fb{border-radius:12px;padding:10px 14px;margin:4px 0 10px;font-weight:600}
+.fb.right{background:var(--green-bg);color:#145A32;border:2px solid var(--green)}
+.fb.wrong{background:var(--red-bg);color:#78281F;border:2px solid var(--red)}
+.diag{background:var(--white);border:3px solid var(--blue);border-radius:18px;padding:18px;margin:16px 0}
+.diag h4{color:var(--blue-dark);margin-top:14px}
+.note{background:#FEF9E7;border-left:6px solid var(--yellow);padding:10px 14px;border-radius:8px;margin:10px 0}
+
+/* ujian */
+.progress{height:14px;background:var(--line);border-radius:999px;overflow:hidden;margin:8px 0 16px}
+.progress>i{display:block;height:100%;background:var(--green)}
+label.f{display:block;font-weight:800;margin:12px 0 4px}
+input[type=text]{width:100%;min-height:48px;font-size:1rem;font-family:inherit;border:2px solid var(--blue);border-radius:12px;padding:8px 14px}
+.nav-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin-top:14px}
+.cert{border:6px double var(--blue);border-radius:18px;padding:22px;text-align:center;background:#fff}
+.score{font-size:3.2rem;font-weight:800;color:var(--blue-dark);line-height:1}
+.hist li{margin:4px 0}
+
+/* tabel */
+table{width:100%;border-collapse:collapse;margin:10px 0 18px;font-size:.95rem}
+th,td{border:2px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--sky);color:var(--blue-dark)}
+.tablewrap{overflow-x:auto}
+
+/* e-book */
+.ebook .sheet{background:#fff;border:2px solid var(--line);border-radius:18px;padding:22px;margin-bottom:22px}
+.ebook .sheet h2{border-bottom:4px solid var(--blue);padding-bottom:6px;color:var(--blue-dark)}
+.ebook ol,.ebook ul{padding-left:1.3em}
+.key{background:var(--green-bg);border:2px solid var(--green);border-radius:12px;padding:10px 14px}
+
+/* cetak */
+@media print{
+  .topbar,.noprint{display:none !important}
+  body{background:#fff}
+}
