@@ -8,7 +8,7 @@
 // ------------------------------------------------------------
 const CLINIC_CONFIG = {
   // Tempelkan URL Web App Google Apps Script di dalam tanda kutip di bawah ini:
-  SPREADSHEET_URL: "",
+  SPREADSHEET_URL: "https://script.google.com/macros/s/AKfycbyPH3Hm2lj_iSVHTIFRtUOdWpV7To95FMd7D7tLoKrG3svT7XdWta5Nnyux_NmAekEe/exec",
   APP_VERSION: "1.0.0"
 };
 
