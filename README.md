@@ -2,7 +2,7 @@
 
 Media pembelajaran digital interaktif berbasis web untuk membantu siswa Sekolah Dasar (SD) mendiagnosis, memahami, dan memperbaiki kesalahan struktur kalimat (sintaksis) bahasa Indonesia melalui pendekatan *before–after writing*.
 
-- **Tautan Aplikasi (GitHub Pages):** `https://bit.ly/klinik-dokter-kalimat`
+- **Tautan Aplikasi (GitHub Pages):** [Klinik Dokter Kalimat](https://aria-dx.github.io/Klinik-Dokter-Kalimat/)
 
 ## Fitur Utama
 
@@ -18,7 +18,7 @@ Panduan ini mencakup 10 kasus kesalahan kalimat umum pada siswa SD, meliputi kal
 ## Struktur Berkas
 
 ```text
-sentence-clinic-sd/
+klinik-dokter-kalimat/
 ├── index.html          # Struktur antarmuka utama (Klinik Interaktif & E-Book)
 ├── style.css           # Gaya visual pastel ramah anak & lencana warna sintaksis
 ├── data.js             # Basis data 10 kasus sintaksis, latihan, dan soal evaluasi
