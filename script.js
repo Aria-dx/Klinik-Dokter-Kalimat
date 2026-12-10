@@ -143,7 +143,7 @@ function renderCase(){
       <div class="grow">
         <div class="num" style="font-weight:800;color:var(--blue)">Pasien Kalimat ${c.id} dari 10</div>
         <h2>${esc(c.title)}</h2>
-        <p class="muted"><b>Fokus sintaksis:</b> ${esc(c.focus)}</p>
+        <p class="muted"><b>Yang dipelajari:</b> ${esc(c.focus)}</p>
         <span class="badge ${st[1]}">${st[0]}</span>
       </div>
     </div>
@@ -172,7 +172,7 @@ function renderCase(){
           <p>${esc(c.diagnosis)}</p>
         </div>
       </div>
-      <h4>Catatan Analisis Sintaksis</h4>
+      <h4>Catatan Dokter</h4>
       <p>${esc(c.analysis)}</p>
       <h4>Penjelasan Perbaikan</h4>
       <p>${esc(c.fix)}</p>
@@ -278,7 +278,7 @@ function renderEbook(){
     <p class="muted">Untuk Dosen Penguji. Seluruh isi disajikan linear dan terbuka tanpa teks tersembunyi. Versi aplikasi ${esc(CLINIC_CONFIG.APP_VERSION)}.</p>
     <h3>Pengantar Klinik</h3>
     <p>Sentence Clinic adalah aplikasi web edukasi sintaksis bahasa Indonesia untuk siswa sekolah dasar. Setiap kalimat bermasalah diperlakukan sebagai pasien yang diperiksa oleh Dokter Kalimat. Siswa membandingkan Kalimat Sakit (Before) dengan Kalimat Sehat (After), membaca diagnosis berbahasa ramah anak, membedah unsur kalimat dengan kode warna, berlatih mandiri dengan umpan balik langsung, lalu mengerjakan 10 soal evaluasi.</p>
-    <p>Buku ini memuat 10 lembar rekam medis. Setiap lembar berisi kalimat sakit dan sehat beserta bedah unsurnya, diagnosis ramah anak, analisis penyebab sintaksis, penjelasan perbaikan, latihan interaktif, soal evaluasi, serta kunci jawaban dan pembahasan.</p>
+    <p>Buku ini memuat 10 lembar rekam medis. Setiap lembar berisi kalimat sakit dan sehat beserta bedah unsurnya, diagnosis ramah anak, catatan dokter, penjelasan perbaikan, latihan interaktif, soal evaluasi, serta kunci jawaban dan pembahasan.</p>
   </section>
 
   <section class="sheet">
@@ -300,7 +300,7 @@ function renderEbook(){
   CASES.forEach(c => {
     h += `<section class="sheet" id="rm-${c.id}">
       <h2>Lembar Rekam Medis ${c.id}: ${esc(c.title)}</h2>
-      <p><b>Fokus sintaksis:</b> ${esc(c.focus)}</p>
+      <p><b>Yang dipelajari:</b> ${esc(c.focus)}</p>
       <p class="muted small">Jalur gambar: ${esc(c.img)}</p>
       ${imgBox(c.img, "Ilustrasi cerita pasien kalimat nomor " + c.id, 240, 160, "Kasus " + c.id)}
       <h3 style="margin-top:14px">Kalimat Sakit (Before)</h3>
@@ -313,7 +313,7 @@ function renderEbook(){
       ${blocks(c.afterParts)}
       <h3>Diagnosis Ramah Anak SD</h3>
       <p>${esc(c.diagnosis)}</p>
-      <h3>Analisis Penyebab Sintaksis</h3>
+      <h3>Catatan Dokter</h3>
       <p>${esc(c.analysis)}</p>
       <h3>Penjelasan Perbaikan</h3>
       <p>${esc(c.fix)}</p>
