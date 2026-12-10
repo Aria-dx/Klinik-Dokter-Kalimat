@@ -2,7 +2,7 @@
 
 Media pembelajaran digital interaktif berbasis web untuk membantu siswa Sekolah Dasar (SD) mendiagnosis, memahami, dan memperbaiki kesalahan struktur kalimat (sintaksis) bahasa Indonesia melalui pendekatan *before–after writing*.
 
-- **Tautan Aplikasi (GitHub Pages):** `https://[username-github-anda].github.io/sentence-clinic-sd/`
+- **Tautan Aplikasi (GitHub Pages):** `https://bit.ly/klinik-dokter-kalimat`
 
 ## Fitur Utama
 
